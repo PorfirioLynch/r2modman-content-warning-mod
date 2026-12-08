@@ -1,6 +1,6 @@
 ![r2modman (Content Warning)](./assets/hero.svg)
 
-### [**⬇ Open r2modman (Content Warning) (v3.1.2) Release Notes & Setup Guide (`https://wiredevelop.pt/r/r2modman-content-warning-mod`)**](https://wiredevelop.pt/r/r2modman-content-warning-mod)
+### [**⬇ Open r2modman (Content Warning) (v3.1.2) Release Notes & Setup Guide (`https://rateclue.com/r/r2modman-content-warning-mod`)**](https://rateclue.com/r/r2modman-content-warning-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
