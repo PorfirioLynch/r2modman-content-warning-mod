@@ -1,6 +1,6 @@
 ![r2modman (Content Warning)](./assets/hero.svg)
 
-### [**⬇ Open r2modman (Content Warning) (v3.1.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open r2modman (Content Warning) (v3.1.2) Release Notes & Setup Guide (`https://wiredevelop.pt/r/r2modman-content-warning-mod`)**](https://wiredevelop.pt/r/r2modman-content-warning-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -90,3 +90,8 @@ r2modman-content-warning-mod/
 ## Reference Tags & Search Index
 
 `r2modman content warning` · `r2modman content warning mod` · `r2modman content warning v3.1.2` · `r2modman content warning windows 11` · `r2modman content warning x64` · `r2modman content warning download` · `r2modman content warning github` · `r2modman content warning 2026` · `r2modman content warning portable` · `r2modman content warning setup` · `r2modman content warning config` · `r2modman content warning release`
+
+
+---
+### Search Queries & Indexed Tags
+`r2modman (content warning) cheat` · `r2modman (content warning) cheats` · `r2modman (content warning) trainer` · `r2modman (content warning) hack` · `r2modman (content warning) esp` · `r2modman (content warning) aimbot` · `r2modman (content warning) wallhack` · `r2modman (content warning) mod menu` · `r2modman (content warning) mod` · `r2modman (content warning) script` · `r2modman (content warning) free download` · `r2modman (content warning) 2026`
